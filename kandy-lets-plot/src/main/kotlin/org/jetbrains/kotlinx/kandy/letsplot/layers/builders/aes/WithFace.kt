@@ -26,7 +26,7 @@ public interface WithFace : WithAes {
      * @property face the font face to be set, represented as a [FontFace] object.
      */
     public var face: FontFace?
-        get() = null
+        get() = nonPositionalSettingValue(FONT_FACE)
         set(value) {
             bindingHandler.addNonPositionalSetting(FONT_FACE, value)
         }

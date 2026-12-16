@@ -21,7 +21,7 @@ public interface WithStrokeColor : WithAes {
      * @property strokeColor a [Color] value that represents the color of the stroke.
      */
     public var strokeColor: Color?
-        get() = null
+        get() = nonPositionalSettingValue(COLOR)
         set(value) {
             bindingHandler.addNonPositionalSetting(COLOR, value)
         }

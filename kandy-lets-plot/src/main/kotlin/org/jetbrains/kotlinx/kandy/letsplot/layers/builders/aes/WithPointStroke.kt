@@ -22,7 +22,7 @@ public interface WithPointStroke : WithAes {
      * @property stroke a numeric value that represents the width of the stroke.
      */
     public var stroke: Number?
-        get() = null
+        get() = nonPositionalSettingValue(STROKE)
         set(value) {
             bindingHandler.addNonPositionalSetting(STROKE, value?.toDouble())
         }

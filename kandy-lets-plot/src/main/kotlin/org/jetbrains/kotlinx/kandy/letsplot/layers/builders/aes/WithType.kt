@@ -27,7 +27,7 @@ public interface WithType : WithAes {
      * @property type the value to be set.
      */
     public var type: LineType?
-        get() = null
+        get() = nonPositionalSettingValue(LINE_TYPE)
         set(value) {
             bindingHandler.addNonPositionalSetting(LINE_TYPE, value)
         }

@@ -23,7 +23,7 @@ public interface WithFatten : WithAes {
      * @property fatten a numeric value that represents the factor by which the elements in those specific plot types should be _fattened_.
      */
     public var fatten: Double?
-        get() = null
+        get() = nonPositionalSettingValue(FATTEN)
         set(value) {
             bindingHandler.addNonPositionalSetting(FATTEN, value)
         }

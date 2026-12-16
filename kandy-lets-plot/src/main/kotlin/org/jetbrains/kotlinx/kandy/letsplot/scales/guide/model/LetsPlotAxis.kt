@@ -76,8 +76,11 @@ public data class Axis<DomainType> @PublishedApi internal constructor(
 }
 
 public var <T : Comparable<T>> Axis<T>.limits: ClosedRange<T>?
-    // TODO(https://github.com/Kotlin/kandy/issues/412)
-    get() = null
+    get() {
+        val min = min ?: return null
+        val max = max ?: return null
+        return min..max
+    }
     set(value) {
         min = value?.start
         max = value?.endInclusive

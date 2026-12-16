@@ -30,7 +30,7 @@ public interface WithWidthAsSize : WithAes {
      * @property width the value to be set.
      */
     public var width: Double?
-        get() = null
+        get() = nonPositionalSettingValue(SIZE)
         set(value) {
             bindingHandler.addNonPositionalSetting(SIZE, value)
         }

@@ -17,7 +17,7 @@ public interface WithSpacerColor : WithAes {
      * @property stroke a numeric value that represents the spacer color.
      */
     public var spacerColor: Color?
-        get() = null
+        get() = nonPositionalSettingValue(SPACER_COLOR)
         set(value) {
             bindingHandler.addNonPositionalSetting(SPACER_COLOR, value)
         }

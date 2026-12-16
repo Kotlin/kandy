@@ -49,7 +49,7 @@ public interface WithAlpha : WithAes {
      * @throws IllegalArgumentException if value is not in the range [0.0, 1.0].
      */
     public var alpha: Double?
-        get() = null
+        get() = nonPositionalSettingValue(ALPHA)
         set(value) {
             value?.let { checkInRange(it) }
             bindingHandler.addNonPositionalSetting(ALPHA, value)

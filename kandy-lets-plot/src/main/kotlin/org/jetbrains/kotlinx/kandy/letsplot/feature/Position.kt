@@ -19,7 +19,7 @@ import org.jetbrains.kotlinx.kandy.ir.feature.LayerFeature
  * @see [Position]
  */
 public var LayerBuilder.position: Position
-    get() = Position.Identity // TODO(https://github.com/Kotlin/kandy/issues/412)
+    get() = layerFeatures[Position.FEATURE_NAME] as? Position ?: Position.Identity
     set(pos) {
         layerFeatures[Position.FEATURE_NAME] = pos
     }

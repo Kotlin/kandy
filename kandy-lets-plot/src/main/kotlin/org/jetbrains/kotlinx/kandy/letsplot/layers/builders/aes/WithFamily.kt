@@ -26,7 +26,7 @@ public interface WithFamily : WithAes {
      * @property family the font family to be set, represented as a [FontFamily] object.
      */
     public var family: FontFamily?
-        get() = null
+        get() = nonPositionalSettingValue(FONT_FAMILY)
         set(value) {
             bindingHandler.addNonPositionalSetting(FONT_FAMILY, value)
         }
