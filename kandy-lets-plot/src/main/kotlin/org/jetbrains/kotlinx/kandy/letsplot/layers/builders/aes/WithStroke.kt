@@ -25,7 +25,7 @@ public interface WithStroke : WithAes {
      * @property stroke a numeric value that represents the width of the stroke.
      */
     public var stroke: Double?
-        get() = null
+        get() = nonPositionalSettingValue(STROKE)
         set(value) {
             bindingHandler.addNonPositionalSetting(STROKE, value)
         }

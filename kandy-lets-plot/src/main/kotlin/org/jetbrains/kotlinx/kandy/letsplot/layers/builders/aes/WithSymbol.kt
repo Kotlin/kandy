@@ -29,7 +29,7 @@ public interface WithSymbol : WithAes {
      * @property symbol the [Symbol] value representing the shape or type of marker.
      */
     public var symbol: Symbol?
-        get() = null
+        get() = nonPositionalSettingValue(SHAPE)
         set(value) {
             bindingHandler.addNonPositionalSetting(SHAPE, value)
         }

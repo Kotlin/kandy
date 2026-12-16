@@ -24,7 +24,7 @@ public interface WithHole : WithAes {
      * @property hole A [Double] value indicating the size of the hole.
      */
     public var hole: Double?
-        get() = null
+        get() = nonPositionalSettingValue(HOLE)
         set(value) {
             bindingHandler.addNonPositionalSetting(HOLE, value)
         }

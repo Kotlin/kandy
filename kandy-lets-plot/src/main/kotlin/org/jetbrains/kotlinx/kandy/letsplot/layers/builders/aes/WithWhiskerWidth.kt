@@ -22,7 +22,7 @@ public interface WithWhiskerWidth : WithAes {
      * @property whiskerWidth a numeric value that represents the ratio of the length of box ends to the width of the box.
      */
     public var whiskerWidth: Double?
-        get() = null
+        get() = nonPositionalSettingValue(WHISKER_WIDTH)
         set(value) {
             bindingHandler.addNonPositionalSetting(WHISKER_WIDTH, value)
         }

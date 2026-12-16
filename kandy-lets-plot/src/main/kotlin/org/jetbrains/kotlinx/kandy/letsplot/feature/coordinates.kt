@@ -105,8 +105,7 @@ public sealed interface CoordinatesTransformation : PlotFeature {
  * ```
  */
 public var PlotBuilder.coordinatesTransformation: CoordinatesTransformation?
-    // TODO(https://github.com/Kotlin/kandy/issues/412)
-    get() = null
+    get() = plotFeatures[CoordinatesTransformation.FEATURE_NAME] as? CoordinatesTransformation
     set(value) {
         value?.let { plotFeatures[CoordinatesTransformation.FEATURE_NAME] = it }
     }

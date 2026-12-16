@@ -25,7 +25,7 @@ public interface WithLabel : WithAes {
      * @property label the value to be set.
      */
     public var label: String?
-        get() = null
+        get() = nonPositionalSettingValue(LABEL)
         set(value) {
             bindingHandler.addNonPositionalSetting(LABEL, value)
         }

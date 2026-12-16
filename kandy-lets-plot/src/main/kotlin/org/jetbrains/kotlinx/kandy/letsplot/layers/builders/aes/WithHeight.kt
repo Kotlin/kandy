@@ -27,7 +27,7 @@ public interface WithHeight : WithAes {
      * @property height a [Double] value to set as the height.
      */
     public var height: Double?
-        get() = null
+        get() = nonPositionalSettingValue(HEIGHT)
         set(value) {
             bindingHandler.addNonPositionalSetting(HEIGHT, value)
         }

@@ -29,7 +29,7 @@ public interface WithFillColor : WithAes {
      * @property fillColor the value to be set.
      */
     public var fillColor: Color?
-        get() = null
+        get() = nonPositionalSettingValue(FILL)
         set(value) {
             bindingHandler.addNonPositionalSetting(FILL, value)
         }

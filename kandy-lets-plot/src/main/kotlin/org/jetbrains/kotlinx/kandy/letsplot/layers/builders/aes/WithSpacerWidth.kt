@@ -16,7 +16,7 @@ public interface WithSpacerWidth : WithAes {
      * @property stroke a numeric value that represents the spacer width.
      */
     public var spacerWidth: Number?
-        get() = null
+        get() = nonPositionalSettingValue(SPACER_WIDTH)
         set(value) {
             bindingHandler.addNonPositionalSetting(SPACER_WIDTH, value?.toDouble())
         }
